@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Banca-Movil-API", "Banca-Movil-API\Banca-Movil-API.csproj", "{FF8E07FA-3D8E-40FA-A6DE-FEFD6EC5B666}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF8E07FA-3D8E-40FA-A6DE-FEFD6EC5B666}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF8E07FA-3D8E-40FA-A6DE-FEFD6EC5B666}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF8E07FA-3D8E-40FA-A6DE-FEFD6EC5B666}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF8E07FA-3D8E-40FA-A6DE-FEFD6EC5B666}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

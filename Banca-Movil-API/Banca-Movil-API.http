@@ -1,0 +1,16 @@
+@Banca_Movil_API_HostAddress = https://localhost:7009
+
+### Sincronizar catálogo TapTap
+POST {{Banca_Movil_API_HostAddress}}/api/recompensas/sincronizar
+
+### Listar categorías
+GET {{Banca_Movil_API_HostAddress}}/api/recompensas/categorias
+
+### Listar productos (paginado)
+GET {{Banca_Movil_API_HostAddress}}/api/recompensas/productos?limit=20&offset=0
+
+### Productos por categoría Cocina
+GET {{Banca_Movil_API_HostAddress}}/api/recompensas/productos?category=cocina&limit=20
+
+### Buscar productos
+GET {{Banca_Movil_API_HostAddress}}/api/recompensas/productos?search=vasos&limit=20
